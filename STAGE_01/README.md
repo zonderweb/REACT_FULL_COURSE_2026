@@ -1,16 +1,49 @@
-# React + Vite
+# REACT FULL COURSE 2026
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Навчальний курс з React — від основ до просунутого рівня.
 
-Currently, two official plugins are available:
+## 📚 Етапи навчання
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Unit 1.6 — Основи компонентів
 
-## React Compiler
+- **Тема:** Unit 1.6 Components
+- **Технології:** React 19, Vite 8
+- **Що вивчається:**
+  - Структура React-проекту на Vite
+  - Функціональні компоненти
+  - Хуки `useState` та `useEffect`
+  - Робота з API (`fetch`, JSONPlaceholder)
+  - Імпорт/експорт модулів
+  - CSS-модульність (окремі стилі для кожного компонента)
+  - Inline-стилі
+  - Темна/світла тема через CSS змінні
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉 [Детальніше про STAGE_01](STAGE_01/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Швидкий старт
+
+```bash
+# Перейти до потрібного етапу
+cd STAGE_01
+
+# Встановити залежності
+npm install
+
+# Запуск dev-сервера
+npm run dev
+
+# Продакшн-збірка
+npm run build
+
+# Перевірка коду
+npm run lint
+```
+
+## 🛠 Технології курсу
+
+- **React 19** — сучасна бібліотека для UI
+- **Vite 8** — швидка збірка та HMR
+- **ESLint** — статичний аналіз коду
+- **CSS Variables** — гнучка система стилів з підтримкою dark/light теми
